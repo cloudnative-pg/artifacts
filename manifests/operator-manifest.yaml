@@ -6957,12 +6957,12 @@ spec:
                 - metadata
                 type: object
               smartShutdownTimeout:
-                default: 0
                 description: |-
                   The time in seconds that controls the window of time reserved for the smart shutdown of Postgres to complete.
                   Make sure you reserve enough time for the operator to request a fast shutdown of Postgres
-                  (that is: `stopDelay` - `smartShutdownTimeout`). Default is 0 seconds, which
+                  (that is: `stopDelay` - `smartShutdownTimeout`). The default is 0 seconds, which
                   skips the smart shutdown and requests a fast shutdown right away.
+                  Before version 1.31, the default was 180 seconds.
                 format: int32
                 type: integer
               startDelay:
@@ -22018,7 +22018,7 @@ spec:
         - name: PULL_SECRET_NAME
           value: cnpg-pull-secret
         - name: OPERATOR_IMAGE_NAME
-          value: ghcr.io/cloudnative-pg/cloudnative-pg-testing:main@sha256:3d81fc126e23bda5f81bae459a4ee4377e02d0bb981ea5d7196eafda13eea057
+          value: ghcr.io/cloudnative-pg/cloudnative-pg-testing:main@sha256:77b11d4c70ec248371486328fd11ee814343c9dc0576a2d8adabe54b83c3f1b3
         - name: OPERATOR_NAMESPACE
           valueFrom:
             fieldRef:
@@ -22028,7 +22028,7 @@ spec:
         envFrom:
         - configMapRef:
             name: cnpg-controller-manager-env-tg99k647m8
-        image: ghcr.io/cloudnative-pg/cloudnative-pg-testing:main@sha256:3d81fc126e23bda5f81bae459a4ee4377e02d0bb981ea5d7196eafda13eea057
+        image: ghcr.io/cloudnative-pg/cloudnative-pg-testing:main@sha256:77b11d4c70ec248371486328fd11ee814343c9dc0576a2d8adabe54b83c3f1b3
         imagePullPolicy: Always
         livenessProbe:
           httpGet:
