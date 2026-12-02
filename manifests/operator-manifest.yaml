@@ -20232,7 +20232,7 @@ spec:
         - name: PULL_SECRET_NAME
           value: cnpg-pull-secret
         - name: OPERATOR_IMAGE_NAME
-          value: ghcr.io/cloudnative-pg/cloudnative-pg-testing:release-1.28@sha256:01e7805d2a3da8e2001f711a91262e099386832cd3822f500aeb2c181cff45da
+          value: ghcr.io/cloudnative-pg/cloudnative-pg-testing:release-1.28@sha256:d7783700e9cbb770d6a30d7af3d8b0e9085ff381278ccf94788b887f7d468a19
         - name: OPERATOR_NAMESPACE
           valueFrom:
             fieldRef:
@@ -20242,7 +20242,7 @@ spec:
         envFrom:
         - configMapRef:
             name: cnpg-controller-manager-env-tg99k647m8
-        image: ghcr.io/cloudnative-pg/cloudnative-pg-testing:release-1.28@sha256:01e7805d2a3da8e2001f711a91262e099386832cd3822f500aeb2c181cff45da
+        image: ghcr.io/cloudnative-pg/cloudnative-pg-testing:release-1.28@sha256:d7783700e9cbb770d6a30d7af3d8b0e9085ff381278ccf94788b887f7d468a19
         imagePullPolicy: Always
         livenessProbe:
           httpGet:
