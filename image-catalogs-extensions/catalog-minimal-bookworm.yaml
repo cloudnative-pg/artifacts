@@ -3,7 +3,7 @@ kind: ClusterImageCatalog
 metadata:
   name: postgresql-minimal-bookworm
   labels:
-    images.cnpg.io/date: "20261130"
+    images.cnpg.io/date: "20261207"
     images.cnpg.io/family: postgresql
     images.cnpg.io/os: bookworm
     images.cnpg.io/publisher: cnpg.io
@@ -11,13 +11,13 @@ metadata:
 spec:
   images:
     - major: 15
-      image: ghcr.io/cloudnative-pg/postgresql:15.20-202611300810-minimal-bookworm@sha256:590dcd6c596162ee01722aa38ae1dfcb24b43b7b4283f538688158080813cba0
+      image: ghcr.io/cloudnative-pg/postgresql:15.20-202612070809-minimal-bookworm@sha256:2a8ca90df16e5f2c7ce63a1d31770d0f3b660a1c20c054b7c6b5b8a03cc39e83
     - major: 16
-      image: ghcr.io/cloudnative-pg/postgresql:16.16-202611300810-minimal-bookworm@sha256:0abd88d1b25b7e2b0df578fe5018b22408785811c58eb97aa2aa19f5f475cc5d
+      image: ghcr.io/cloudnative-pg/postgresql:16.16-202612070809-minimal-bookworm@sha256:049695f950d53df4c7db10783f803338c7e02d51b284f448d73cc466f6e3f9cb
     - major: 17
-      image: ghcr.io/cloudnative-pg/postgresql:17.12-202611300810-minimal-bookworm@sha256:84a33a05ad6fab9142b33539dedac0c629e47c120030c0551ea9c3ec265587c0
+      image: ghcr.io/cloudnative-pg/postgresql:17.12-202612070809-minimal-bookworm@sha256:8461804f39b5ecbe5b310e12d5b3aa98b49cee188ece9ed2fec0a9eee52b3c16
     - major: 18
-      image: ghcr.io/cloudnative-pg/postgresql:18.7-202611300810-minimal-bookworm@sha256:9dd22920e7942ba4d7964a16197309672dc0ca117866c74e8f9774def4c5fe47
+      image: ghcr.io/cloudnative-pg/postgresql:18.7-202612070809-minimal-bookworm@sha256:7386cd3336d94c2e1a016085fc543add6ca28b20ff738daa7699db0e35e7c2f2
       extensions:
         - name: pg-crash
           image:
@@ -51,7 +51,7 @@ spec:
           image:
             reference: ghcr.io/cloudnative-pg/wal2json:2.7-202611301201-18-bookworm@sha256:98ff04956c98aabbd2ef28c4bd2500d6ea735bb9e2487402002089cf06025e99
     - major: 19
-      image: ghcr.io/cloudnative-pg/postgresql:19.0-202611300810-minimal-bookworm@sha256:cdd625c3e3807a5874fe3ee9473aea378a036be99175ef48e5c15d3f6d5fbdaa
+      image: ghcr.io/cloudnative-pg/postgresql:19.0-202612070809-minimal-bookworm@sha256:fae466901f3ba1587decaa5a6371a2f2810743c76325fd0ab63c787c75d55d67
       extensions:
         - name: pg-crash
           image:
