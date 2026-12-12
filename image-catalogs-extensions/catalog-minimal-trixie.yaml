@@ -33,7 +33,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612101312-18-trixie@sha256:dd4c8a573836f7a0cf4ad774ad25dc80718e5fcd7b3a17fbebdefc64e01a9de7
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202612101312-18-trixie@sha256:15b5b18ae018529f6b68045affa6cbeb36bbda63079451a215e51b3ae85b64a7
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612120559-18-trixie@sha256:092fa9ef93058a1be8f7579fb95c07e05c36791a9ea236e5acf3fe7a91279fa6
         - name: postgis
           image:
             reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612101312-18-trixie@sha256:0a1d6a851c749562dee11cb6c8afe0a71c7fcded5349c53cd6afdd00f1ec4a85
@@ -67,7 +67,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612101312-19-trixie@sha256:923d14361008d275eb2b49331188e8279ad6c0bee44783cf5347c160efdf9581
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:0.8.7-202612101312-19-trixie@sha256:61b6535a3001d028d648edfd34707206b90f3e216d8754ffabc7b3b9d572e9fd
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612120559-19-trixie@sha256:9207c60be84f89d57ddd98c7315fe83cdb860929a6fb0e2433a14477f3418694
         - name: postgis
           image:
             reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612101312-19-trixie@sha256:ac4050819f7361aff32a43bf070e6e30c3493eacbe821f963df477e773b277ac
