@@ -6,17 +6,17 @@ metadata:
     images.cnpg.io/family: postgresql
     images.cnpg.io/type: system
     images.cnpg.io/os: trixie
-    images.cnpg.io/date: '20261207'
+    images.cnpg.io/date: '20261214'
     images.cnpg.io/publisher: cnpg.io
 spec:
   images:
   - major: 15
-    image: ghcr.io/cloudnative-pg/postgresql:15.20-202612070809-system-trixie@sha256:26e3414f03d1e57340eb36542afaf79a907a8bc00e52276bfec4a821492c7fe7
+    image: ghcr.io/cloudnative-pg/postgresql:15.20-202612140810-system-trixie@sha256:88e453f69fec1cd56c39bd54ed96fed00a958dda91eb24fc9de3cd2cab93748c
   - major: 16
-    image: ghcr.io/cloudnative-pg/postgresql:16.16-202612070809-system-trixie@sha256:9fad9f69b1ddcefe53ad6f300159891b1c90e8d7b1cf56c5ad338c7cb9d98294
+    image: ghcr.io/cloudnative-pg/postgresql:16.16-202612140810-system-trixie@sha256:e3ae2f977720d94a36115a9e26ce5cadcc8802b0218a3159b142644860df6f65
   - major: 17
-    image: ghcr.io/cloudnative-pg/postgresql:17.12-202612070809-system-trixie@sha256:2c450a191ca6ca0bf199b048dc17510aa22428560e1efe419bad040cc1105ad5
+    image: ghcr.io/cloudnative-pg/postgresql:17.12-202612140810-system-trixie@sha256:77d53da7ca4eb23b05f287b7976f3228e7e1b8fbbfe6767ba21cc16e9fe79c7d
   - major: 18
-    image: ghcr.io/cloudnative-pg/postgresql:18.7-202612070809-system-trixie@sha256:12865265f2a0f5bb63c3acd644bc8dc6c3bdf688e7c8a6cf77978d69bfbfca28
+    image: ghcr.io/cloudnative-pg/postgresql:18.7-202612140810-system-trixie@sha256:aa612272d7842711011a266d763111ff0ada3a61b7c040d1e6905654fdd5b0f5
   - major: 19
-    image: ghcr.io/cloudnative-pg/postgresql:19.0-202612070809-system-trixie@sha256:d8fa1853a8fa8f124d1396b410ab1f94ba5d143dc631ce8b017e32122225e4b3
+    image: ghcr.io/cloudnative-pg/postgresql:19.0-202612140810-system-trixie@sha256:03e8e8594880bd73b261e6caa9da385adda269b61f1ca9dd94f53e4d1b03c57e
