@@ -19689,11 +19689,11 @@ subjects:
 ---
 apiVersion: v1
 data:
-  PGBOUNCER_IMAGE_NAME: ghcr.io/cloudnative-pg/pgbouncer:1.26.1
+  PGBOUNCER_IMAGE_NAME: ghcr.io/cloudnative-pg/pgbouncer:1.26.2
   POSTGRES_IMAGE_NAME: ghcr.io/cloudnative-pg/postgresql:19.0-system-trixie
 kind: ConfigMap
 metadata:
-  name: cnpg-controller-manager-env-tg99k647m8
+  name: cnpg-controller-manager-env-fgbgt9tf2k
   namespace: cnpg-system
 ---
 apiVersion: v1
@@ -20232,7 +20232,7 @@ spec:
         - name: PULL_SECRET_NAME
           value: cnpg-pull-secret
         - name: OPERATOR_IMAGE_NAME
-          value: ghcr.io/cloudnative-pg/cloudnative-pg-testing:release-1.28@sha256:e6a50a4940296103a7b6c3c77bd3da7ec9e78ee0f20c9d6c57699c547bb0ab88
+          value: ghcr.io/cloudnative-pg/cloudnative-pg-testing:release-1.28@sha256:f92779e016d6b12441ef43df3a70972e3415776ba11d5d2b25c2c1fd442436ff
         - name: OPERATOR_NAMESPACE
           valueFrom:
             fieldRef:
@@ -20241,8 +20241,8 @@ spec:
           value: cnpg-default-monitoring
         envFrom:
         - configMapRef:
-            name: cnpg-controller-manager-env-tg99k647m8
-        image: ghcr.io/cloudnative-pg/cloudnative-pg-testing:release-1.28@sha256:e6a50a4940296103a7b6c3c77bd3da7ec9e78ee0f20c9d6c57699c547bb0ab88
+            name: cnpg-controller-manager-env-fgbgt9tf2k
+        image: ghcr.io/cloudnative-pg/cloudnative-pg-testing:release-1.28@sha256:f92779e016d6b12441ef43df3a70972e3415776ba11d5d2b25c2c1fd442436ff
         imagePullPolicy: Always
         livenessProbe:
           httpGet:
