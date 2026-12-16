@@ -21,22 +21,22 @@ spec:
       extensions:
         - name: pg-crash
           image:
-            reference: ghcr.io/cloudnative-pg/pg-crash:0.3-202612161031-18-bookworm@sha256:a8af2e324f085c2293f07c1b97bbf13ec862bd660fabac5affef3f8018c44a7f
+            reference: ghcr.io/cloudnative-pg/pg-crash:0.3-202612161110-18-bookworm@sha256:24801d2d65a89bb5748725e6d647a6888284a1f5b6a28b17e9c84ab1aafb3706
         - name: pg-ivm
           image:
-            reference: ghcr.io/cloudnative-pg/pg-ivm:1.17-202612161031-18-bookworm@sha256:d4f2a340a07b16d6361c7c01dd5b80b21a029a594b95e7c55e12ca383b287b9d
+            reference: ghcr.io/cloudnative-pg/pg-ivm:1.17-202612161110-18-bookworm@sha256:31711ae48b75d5c79805f9209d0982070d65ebbdad7a666044cba0209d86fb0e
         - name: pgaudit
           image:
-            reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202612161031-18-bookworm@sha256:5c8f60a3ae25b86026f343764ebc98074ce1355417ac3c7a2c24cef612e4eb83
+            reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202612161110-18-bookworm@sha256:8850ddf1aa36b7696fda838327a9ef0f0cf39ea541176065e39cee380af599a9
         - name: pgrouting
           image:
-            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612161031-18-bookworm@sha256:d77e2e8d8f3cdbe27d3320bb5f396a9e31d85698b7341923864e78755c41fd34
+            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612161110-18-bookworm@sha256:62dec21f086daf0cf35f81f0521d4a7a9f7f68461cb4249561ba1f3065e7d0b4
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612161031-18-bookworm@sha256:55cde8bcf908751853a58ff50d25f594eb30c85e3814547ea1220facf50f551a
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612161110-18-bookworm@sha256:8788d2ee524bfed8db03d9a0b1274116d1f7b5b2b8d3b197adf56082cbfec414
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612161031-18-bookworm@sha256:171f88c928377b78c168b358b2ffeaadfaadd4aa71479004f1c75545c65767ba
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612161110-18-bookworm@sha256:0a51b37c480eecda46e2b592a9ab84c8c4a8a0c44b829d6d7ed3eb4265127d2a
           ld_library_path:
             - system
           env:
@@ -46,31 +46,31 @@ spec:
               value: ${image_root}/share/proj
         - name: timescaledb-oss
           image:
-            reference: ghcr.io/cloudnative-pg/timescaledb-oss:2.32.0-202612161031-18-bookworm@sha256:d433b89d1ca694297797e8d582d3a656aaf8be97f3e2cfa081fe5dc9ec04786d
+            reference: ghcr.io/cloudnative-pg/timescaledb-oss:2.32.0-202612161110-18-bookworm@sha256:7e99b811638d27a0a91beed97eea22e548e0980a1cda2695c6878ff6bf9b4bf8
         - name: wal2json
           image:
-            reference: ghcr.io/cloudnative-pg/wal2json:2.7-202612161031-18-bookworm@sha256:6c65968459d4bb69da5e46793261036a4dde358bf5282c04cbf41b9ab1cf1a21
+            reference: ghcr.io/cloudnative-pg/wal2json:2.7-202612161110-18-bookworm@sha256:5cf0f4989e8f8ca421552883350e0242c348e0705e9756dd8899411dd1bdffd1
     - major: 19
       image: ghcr.io/cloudnative-pg/postgresql:19.0-202612140810-minimal-bookworm@sha256:c74949f1628731defdd0ede783f5d2cb0e8cf0b803e592ae45765c8b7fd4f372
       extensions:
         - name: pg-crash
           image:
-            reference: ghcr.io/cloudnative-pg/pg-crash:0.3-202612161031-19-bookworm@sha256:1df05d04ec2907bf86bc894872bcafc02f50173c4a03ccefa79492eb4160b7fd
+            reference: ghcr.io/cloudnative-pg/pg-crash:0.3-202612161110-19-bookworm@sha256:e43e802821c8521254ca48463e0952c47570708225bfe6ffb475e278141864b2
         - name: pg-ivm
           image:
-            reference: ghcr.io/cloudnative-pg/pg-ivm:1.17-202612161031-19-bookworm@sha256:27c544977f275787a908af2e722876e1ecd381a7192f3260440955b998eff9fe
+            reference: ghcr.io/cloudnative-pg/pg-ivm:1.17-202612161110-19-bookworm@sha256:92ef610a51f80232b33aaa6b80b5fc34df0aaeb82f9577ceb5fca7878400fc37
         - name: pgaudit
           image:
-            reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202612161031-19-bookworm@sha256:2dc09fc8dab4b3b919aeaa867c7173759ba6f44a95030a8353c99bbb97f9633c
+            reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202612161110-19-bookworm@sha256:4591725bd5bb922edf09a7af5f4f2df85d737b101d01226697dff859018a0910
         - name: pgrouting
           image:
-            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612161031-19-bookworm@sha256:6e2ae37bc953e0cbfe53f6fa8177dea3dcae80074a2b919fe1d94516760d7055
+            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612161110-19-bookworm@sha256:1b68951c825143866a3ec59654ad2c77b5d6d3667332f94fe537869a216ed35b
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612161031-19-bookworm@sha256:8c48322a209d2ef31ba805f9b2f02196ae62bb6a602e64e60589c1e8293db145
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612161110-19-bookworm@sha256:24797794f252faeed52b843c9a8815926422bb91fa670c5c7b16cf1ff3b2fb3e
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612161031-19-bookworm@sha256:e3cd5d281a34348f75e5a65da039b3c8c4c93dfe019a698a05ba4fa04819b576
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612161110-19-bookworm@sha256:95ee2f95057360469172980d92879c5ad65ebe2dc148d0cff699729b218b367c
           ld_library_path:
             - system
           env:
@@ -80,4 +80,4 @@ spec:
               value: ${image_root}/share/proj
         - name: wal2json
           image:
-            reference: ghcr.io/cloudnative-pg/wal2json:2.7-202612161031-19-bookworm@sha256:f85166f96a73ca59dc935d55faddd5d512f911766f2fa02cf16a248bdca565b8
+            reference: ghcr.io/cloudnative-pg/wal2json:2.7-202612161110-19-bookworm@sha256:d4fa1cd6d22e1e9533703d0c96a30857c05c306d5356e591b90b4aa2eb681767
