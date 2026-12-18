@@ -74,8 +74,9 @@ spec:
               method:
                 default: barmanObjectStore
                 description: |-
-                  The backup method to be used, possible options are `barmanObjectStore`,
-                  `volumeSnapshot` or `plugin`. Defaults to: `barmanObjectStore`.
+                  The backup method to be used, possible options are `volumeSnapshot`
+                  or `plugin`. The `barmanObjectStore` method, which is the default, is
+                  not supported and is rejected: always set the method explicitly.
                 enum:
                 - barmanObjectStore
                 - volumeSnapshot
@@ -1767,7 +1768,11 @@ spec:
                 description: The configuration to be used for backups
                 properties:
                   barmanObjectStore:
-                    description: The configuration for the barman-cloud tool suite
+                    description: |-
+                      The configuration for the barman-cloud tool suite.
+                      Unsupported, only kept for API compatibility: a cluster using this
+                      field is rejected. Use a CNPG-I plugin, such as the Barman Cloud
+                      Plugin, instead.
                     properties:
                       azureCredentials:
                         description: The credentials to use to upload data to Azure
@@ -2170,11 +2175,11 @@ spec:
                       rule: '!has(self.s3AddressingStyle) || has(self.s3Credentials)'
                   retentionPolicy:
                     description: |-
-                      RetentionPolicy is the retention policy to be used for backups
-                      and WALs (i.e. '60d'). The retention policy is expressed in the form
-                      of `XXu` where `XX` is a positive integer and `u` is in `[dwm]` -
-                      days, weeks, months.
-                      It's currently only applicable when using the BarmanObjectStore method.
+                      RetentionPolicy has no effect: the retention of backups and WALs is
+                      handled by the backup plugin in use.
+
+                      Deprecated: use the retention features of the backup plugin in use.
+                      This field will be removed in a future release.
                     pattern: ^[1-9][0-9]*[dwm]$
                     type: string
                   target:
@@ -3468,7 +3473,10 @@ spec:
                     external cluster which is used in the other sections of the configuration
                   properties:
                     barmanObjectStore:
-                      description: The configuration for the barman-cloud tool suite
+                      description: |-
+                        The configuration for the barman-cloud tool suite.
+                        Unsupported, only kept for API compatibility: it cannot be used for a
+                        recovery or by a replica cluster. Use `plugin` instead.
                       properties:
                         azureCredentials:
                           description: The credentials to use to upload data to Azure
@@ -20549,8 +20557,9 @@ spec:
               method:
                 default: barmanObjectStore
                 description: |-
-                  The backup method to be used, possible options are `barmanObjectStore`,
-                  `volumeSnapshot` or `plugin`. Defaults to: `barmanObjectStore`.
+                  The backup method to be used, possible options are `volumeSnapshot`
+                  or `plugin`. The `barmanObjectStore` method, which is the default, is
+                  not supported and is rejected: always set the method explicitly.
                 enum:
                 - barmanObjectStore
                 - volumeSnapshot
@@ -22018,7 +22027,7 @@ spec:
         - name: PULL_SECRET_NAME
           value: cnpg-pull-secret
         - name: OPERATOR_IMAGE_NAME
-          value: ghcr.io/cloudnative-pg/cloudnative-pg-testing:main@sha256:d426af6c350141e2defedb73ae3f4bbc82e237cd6c951e1bc86a4c6858362020
+          value: ghcr.io/cloudnative-pg/cloudnative-pg-testing:main@sha256:76ff2b1805e693ea2bf48b5fd6efd1eb272cdf8cbef9e26441d1211ee8a1e7dd
         - name: OPERATOR_NAMESPACE
           valueFrom:
             fieldRef:
@@ -22028,7 +22037,7 @@ spec:
         envFrom:
         - configMapRef:
             name: cnpg-controller-manager-env-fgbgt9tf2k
-        image: ghcr.io/cloudnative-pg/cloudnative-pg-testing:main@sha256:d426af6c350141e2defedb73ae3f4bbc82e237cd6c951e1bc86a4c6858362020
+        image: ghcr.io/cloudnative-pg/cloudnative-pg-testing:main@sha256:76ff2b1805e693ea2bf48b5fd6efd1eb272cdf8cbef9e26441d1211ee8a1e7dd
         imagePullPolicy: Always
         livenessProbe:
           httpGet:
