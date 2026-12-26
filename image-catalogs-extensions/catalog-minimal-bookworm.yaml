@@ -30,10 +30,10 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202612261124-18-bookworm@sha256:a4ccba3e3b1965ba9558306cd5fd60053cdd204acf6a6bfa383af8f07f229704
         - name: pgrouting
           image:
-            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612211314-18-bookworm@sha256:fb23cccb8e45f605a3a278a0748e21d852355f7ac5e76fb363998fa750d8f4c4
+            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612261207-18-bookworm@sha256:a4b3a4349db3280c61acb8a3d7ba09c9d844a6229d34d6f6ce3b0a38b127d583
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612221513-18-bookworm@sha256:a69ae5af5a43bc3cccd080bab933726806688df946afa6eeba9b833cfc3dd5d0
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612261124-18-bookworm@sha256:5f63ac3bac2b30ea6e4071d429bc745e1aa3b921fce322caf8a1001081e7573c
         - name: postgis
           image:
             reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612261140-18-bookworm@sha256:186945f32fca5e865d6ddb24ecc44bbfb4e52239f559e18842b0034ab8e29d39
@@ -64,10 +64,10 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202612261124-19-bookworm@sha256:2597688996300082ff5ccaa56b56076054f499667fac6d2e097610aa382dc48d
         - name: pgrouting
           image:
-            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612211314-19-bookworm@sha256:f2d4d59a744b896e36acdfa167b66a588cc926b628d7c90296b6d39cb0dffacc
+            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612261207-19-bookworm@sha256:54dfe831bbe8a88162b9be425ebd29f85c1f405cedec24890bd2903da9aa3f0d
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612221513-19-bookworm@sha256:9f70d861da9a30f158753938ca9574db2c9e6e80812f4eb2d1c8eb339f92f330
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612261124-19-bookworm@sha256:3d11973c5c23a131a27b2181d1c1e9369acec9ac1f7e67b45c743fe91dede8a2
         - name: postgis
           image:
             reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612261140-19-bookworm@sha256:8f6582bac1a1ed8ff5d43896c9496cb5f096db2a7f7fd5253fefbc8e44823de6

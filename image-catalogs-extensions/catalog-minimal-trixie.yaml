@@ -30,10 +30,10 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202612261124-18-trixie@sha256:3ab06b97352b2aa27ee8617b7d9fddc6d2fe1f4a044246229ca39e0451ead72b
         - name: pgrouting
           image:
-            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612211314-18-trixie@sha256:992804e75802ece6dc8ae998794cda70dc0d6793eff07d9042873f08bf40199d
+            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612261207-18-trixie@sha256:73cdf94c46463060bab38f7fb44156ab259dc1a8c48a28bb98d85577ad41d88a
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612221513-18-trixie@sha256:9fe0b9d664c47f220b9de02adb96a4155bb69b8800e27cb02c5bc639d47ea1e4
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612261124-18-trixie@sha256:d14d95c0b0a0949806688141c1a06439acc9da13865878b7282e544fa40fa3a4
         - name: postgis
           image:
             reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612261140-18-trixie@sha256:6b65534154a6501c080f8ae695bb8d7cadb08444d8426c1c4cd1a43d3974193b
@@ -64,10 +64,10 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202612261124-19-trixie@sha256:af93b4e197a0fde13be73d37ac2b157771fbfcdc79932ad095e97c3701685676
         - name: pgrouting
           image:
-            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612211314-19-trixie@sha256:7aa0f3fe285dee59fa5351513ba0bf49522f332189ec68fa636ac7b0abe8545d
+            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612261207-19-trixie@sha256:63347f974ba89a48e2c1d18e0054a8a74771e68247f6ef0a84e0f76d0b00877d
         - name: pgvector
           image:
-            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612221513-19-trixie@sha256:5fd407c00776c8ec8d0a7773254b69150058688c98f1edfc3da3db204f09a894
+            reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612261124-19-trixie@sha256:aec92589c266c6795fedaa2e3b91bdbc6f6027d5bf9f5753c25aa421b9933731
         - name: postgis
           image:
             reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.0-202612261140-19-trixie@sha256:ba842e395022039cb0ba373e8c1bda2192e4595398b1620db5daad0e231d5d14
