@@ -30,7 +30,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202612291718-18-bookworm@sha256:8cc0c43e855d2b8e65585e522566b3e6dd5ebdda97ef643b259de341798845e0
         - name: pgrouting
           image:
-            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612291718-18-bookworm@sha256:3467328b8d082f115e9df4c110c1b748c991078912cb73398fa2a37183e34c02
+            reference: ghcr.io/cloudnative-pg/pgrouting:4.1.0-202612301232-18-bookworm@sha256:71e568f779a621ed662c75fa19fb97e8c2597b16814a06761545e5877a830f29
         - name: pgvector
           image:
             reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612291718-18-bookworm@sha256:c241f31df8867975d48fc43680637d8964dd6c676e49311115c53d5a553fa0ab
@@ -64,7 +64,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202612291718-19-bookworm@sha256:74580ac76b56bd1ca969bba724b23836f7bec2b8ea4852625b8ace4874335864
         - name: pgrouting
           image:
-            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612291718-19-bookworm@sha256:aa23d008c8dd3276a0e18bba5e4a0f6ed5d1055e286065b95c899ee34c9f7666
+            reference: ghcr.io/cloudnative-pg/pgrouting:4.1.0-202612301232-19-bookworm@sha256:4430bf251855896913f84b5bc493df1316db56246ced5bca626314afdfeda6c6
         - name: pgvector
           image:
             reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612291718-19-bookworm@sha256:7885f6c45fdb9f307f5b7678cc6ec60cbbcaa2a26f59ee20d3f6846af4393960

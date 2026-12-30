@@ -30,7 +30,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:18.1-202612291718-18-trixie@sha256:fefccb87d628e0246e707fc2251c5851ea6d641694d413730acdc9aec6962ab8
         - name: pgrouting
           image:
-            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612291718-18-trixie@sha256:5cf8bfb6d84d8719196c5b7270f2fb99b3e8545ba60efa4cb04f0678531f7d42
+            reference: ghcr.io/cloudnative-pg/pgrouting:4.1.0-202612301232-18-trixie@sha256:24639f1743debe72e3668938a6e8cdf0c5e9182fb3c501e485b506fc72217031
         - name: pgvector
           image:
             reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612291718-18-trixie@sha256:6f60f131c6a5b3dfe94902e9f33a7161c2a294366b967fd0ee787261e6d9c30b
@@ -64,7 +64,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgaudit:19.0-202612291718-19-trixie@sha256:caa5b022ef2fc74033e400605de2ea9c3c0bed022ed9badab7f9fc4944c63121
         - name: pgrouting
           image:
-            reference: ghcr.io/cloudnative-pg/pgrouting:4.0.3-202612291718-19-trixie@sha256:e61f3c0ebbeeeb9eed33a457cba7912dab7cbad04e15d7ea3d500c789d147d66
+            reference: ghcr.io/cloudnative-pg/pgrouting:4.1.0-202612301232-19-trixie@sha256:2b4ea32adc58b0a22c57a1eaabf3456274cb2528e755f96386527fca719fbbd1
         - name: pgvector
           image:
             reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612291718-19-trixie@sha256:ecbda7ca906eb1901d5db0cf6bfdd8029a6ff1b2a5179a1a81e514a6333ba7c7
