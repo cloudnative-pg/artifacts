@@ -36,7 +36,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612291718-18-trixie@sha256:6f60f131c6a5b3dfe94902e9f33a7161c2a294366b967fd0ee787261e6d9c30b
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612291733-18-trixie@sha256:4b491839a14715edc27c791cd6bcf67d575cb1a4570b9affccaa88e47198e082
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612301308-18-trixie@sha256:1fce56e4bc9e900a14fd16619629aefdb5d4d72631ca7dcf0e551ffcc5e52d0b
           ld_library_path:
             - system
           env:
@@ -70,7 +70,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612291718-19-trixie@sha256:ecbda7ca906eb1901d5db0cf6bfdd8029a6ff1b2a5179a1a81e514a6333ba7c7
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612291733-19-trixie@sha256:dad6b809a43bcd88073ebb6c5f6c84e6afe2195f7c43d1c3f93fea7dfd1575a3
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612301308-19-trixie@sha256:1807d7138e609357bc33121a0cdba0aa8d98b4e9d64314e905c6428b22ffd39e
           ld_library_path:
             - system
           env:

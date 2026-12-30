@@ -36,7 +36,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612291718-18-bookworm@sha256:c241f31df8867975d48fc43680637d8964dd6c676e49311115c53d5a553fa0ab
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612291733-18-bookworm@sha256:3643f603bffe1c1da967bd1960805aac8a3266361a8906f73d82ea354a570eee
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612301308-18-bookworm@sha256:0d3eb566b5e108ae599d1a0864ea4c1e8cb9e1ffcb5a2033a194dd30603e7b3f
           ld_library_path:
             - system
           env:
@@ -70,7 +70,7 @@ spec:
             reference: ghcr.io/cloudnative-pg/pgvector:1.0.0-202612291718-19-bookworm@sha256:7885f6c45fdb9f307f5b7678cc6ec60cbbcaa2a26f59ee20d3f6846af4393960
         - name: postgis
           image:
-            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612291733-19-bookworm@sha256:18120ac558fb99a5cd920f7c1e2901ce5399be0b451e9127b346398919d5fae6
+            reference: ghcr.io/cloudnative-pg/postgis-extension:3.7.1-202612301308-19-bookworm@sha256:6d3547932f36692557f3a1b8faa3cfbc845025eaf9c0939b084e92e15950f653
           ld_library_path:
             - system
           env:
